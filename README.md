@@ -1,6 +1,6 @@
 # AI Infrastructure & MCP Labs
 
-Hands-on learning notes and reproducible experiments exploring the Model Context Protocol (MCP), AI-agent integrations, and secure AI infrastructure.
+Hands-on learning notes documenting experiments with the Model Context Protocol (MCP), AI-agent integrations, and secure AI infrastructure.
 
 > **Portfolio scope:** This repository documents guided, hands-on labs and personal experiments. It is not a claim of commercial production experience. Each lab distinguishes verified execution from planned or incomplete work.
 
